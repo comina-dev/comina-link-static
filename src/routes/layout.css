@@ -1,3 +1,10 @@
 @import 'tailwindcss';
 @plugin '@tailwindcss/forms';
 @plugin '@tailwindcss/typography';
+
+
+.m-hr {
+	margin-top: 12px;
+	margin-bottom: 12px;
+	color: var(--small-text-color);
+}
