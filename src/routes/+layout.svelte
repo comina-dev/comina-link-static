@@ -59,10 +59,10 @@
 				<a href="/about" class="ml-3 text-xs tracking-wider transition">About</a>
 			</li>
 			<li>
-				<a href="/visitor" class="ml-3 text-xs tracking-wider transition">Blog</a>
+				<a href="/blog" class="ml-3 text-xs tracking-wider transition">Blog</a>
 			</li>
 			<li>
-				<a href="/organizations" class="ml-3 text-xs tracking-wider transition"
+				<a href={data.docslink} class="ml-3 text-xs tracking-wider transition" target="_blank"
 					>Docs<i class="fa-solid fa-arrow-up-right-from-square ml-1"></i></a
 				>
 			</li>
@@ -72,15 +72,17 @@
 			</li>
 			<li class="hidden md:flex">
 				<a
-					href="https://github.com/comina-dev/comina-link.git"
+					href={data.github_repolink}
 					class="text-xs tracking-wider transition"
+					target="_blank"
 					title="Github"><i class="fa-brands fa-github"></i></a
 				>
 			</li>
 			<li class="hidden md:flex">
 				<a
-					href="https://gitlab.com/comina-dev/comina-link.git"
+					href={data.gitlab_repolink}
 					class="mr-3 text-xs tracking-wider transition"
+					target="_blank"
 					title="Gitlab"><i class="fa-brands fa-gitlab"></i></a
 				>
 			</li>
@@ -88,10 +90,8 @@
 			<!---->
 			<!--s: souce-c-link-sp-->
 			<li class="flex md:hidden">
-				<a
-					href="/"
-					class="mr-3 text-xs tracking-wider transition"
-					title="Souce"><i class="fa-solid fa-code"></i></a
+				<a href="/" class="mr-3 text-xs tracking-wider transition" title="Souce"
+					><i class="fa-solid fa-code"></i></a
 				>
 			</li>
 			<!--e: souce-c-link-sp-->
