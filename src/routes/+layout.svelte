@@ -25,11 +25,11 @@
 </svelte:head>
 
 <header
-	class="fixed top-4 left-1/2 z-20 max-h-15 w-[90%] -translate-x-1/2 rounded-4xl border border-black/10 bg-white/80 backdrop-blur-md transition-all duration-500 md:w-[80%] lg:w-[60%]"
+	class="fixed top-4 left-1/2 z-20 w-[90%] -translate-x-1/2 rounded-4xl border border-black/10 bg-white/80 backdrop-blur-md transition-all duration-500 md:w-[80%] lg:w-[60%]"
 >
 	<div class="flex p-2">
 		<a href="/" class="flex transition">
-			<img src={data.serviceIconUrlShort} alt={data.serviceName} class="h-10 w-auto rounded-4xl" />
+			<img src={data.serviceIconUrlShort} alt={data.serviceName} class="h-12 w-auto rounded-4xl" />
 			<p class="m-auto ml-2 hidden font-bold md:block">{data.serviceName}</p>
 		</a>
 		<nav class="ml-auto flex list-none items-center gap-5 whitespace-nowrap transition">
@@ -38,7 +38,7 @@
 				<button
 					/*onclick={() => openModal('a')}*/
 					type="button"
-					class="header-search-btn ml-3 hidden cursor-pointer text-xs tracking-wider transition xl:flex"
+					class="header-search-btn ml-3 hidden cursor-pointer text-sm tracking-wider transition xl:flex"
 					><i class="fa-solid fa-magnifying-glass my-auto mr-1"></i><kbd>Ctrl&nbsp;K</kbd></button
 				>
 			</li>
@@ -54,15 +54,15 @@
 				>
 			</li>
 			<!--e: search-b-sp-->
-			<li><a href="/" class="ml-1 text-xs tracking-wider transition">Home</a></li>
+			<li><a href="/" class="ml-1 text-sm tracking-wider transition">Home</a></li>
 			<li>
-				<a href="/about" class="ml-3 text-xs tracking-wider transition">About</a>
+				<a href="/about" class="ml-3 text-sm tracking-wider transition">About</a>
 			</li>
 			<li>
-				<a href="/blog" class="ml-3 text-xs tracking-wider transition">Blog</a>
+				<a href="/blog" class="ml-3 text-sm tracking-wider transition">Blog</a>
 			</li>
 			<li>
-				<a href={data.docslink} class="ml-3 text-xs tracking-wider transition" target="_blank"
+				<a href={data.docslink} class="ml-3 text-sm tracking-wider transition" target="_blank"
 					>Docs<i class="fa-solid fa-arrow-up-right-from-square ml-1"></i></a
 				>
 			</li>
@@ -73,7 +73,7 @@
 			<li class="hidden md:flex">
 				<a
 					href={data.github_repolink}
-					class="text-xs tracking-wider transition"
+					class="text-sm tracking-wider transition"
 					target="_blank"
 					title="Github"><i class="fa-brands fa-github"></i></a
 				>
@@ -81,7 +81,7 @@
 			<li class="hidden md:flex">
 				<a
 					href={data.gitlab_repolink}
-					class="mr-3 text-xs tracking-wider transition"
+					class="mr-4 text-sm tracking-wider transition"
 					target="_blank"
 					title="Gitlab"><i class="fa-brands fa-gitlab"></i></a
 				>
@@ -90,7 +90,7 @@
 			<!---->
 			<!--s: souce-c-link-sp-->
 			<li class="flex md:hidden">
-				<a href="/" class="mr-3 text-xs tracking-wider transition" title="Souce"
+				<a href="/" class="mr-4 text-xs tracking-wider transition" title="Souce"
 					><i class="fa-solid fa-code"></i></a
 				>
 			</li>
