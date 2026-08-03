@@ -98,7 +98,14 @@
 		</nav>
 	</div>
 </header>
-{@render children()}
+
+<main class="min-h-screen">
+	{@render children()}
+</main>
+
+<footer class="">
+	test
+</footer>
 
 <style>
 	.header-search-btn {
