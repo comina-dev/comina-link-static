@@ -103,8 +103,43 @@
 	{@render children()}
 </main>
 
-<footer class="">
-	test
+<footer class="bg-black py-8">
+	<div class="container mx-auto grid grid-cols-4 gap-4">
+		<div class="flex flex-col">
+			<a href="/"><img src={data.serviceIconUrlShort} alt={data.serviceName} class="h-15" /></a>
+			<a href="/" class="mt-4 text-xl font-bold text-white">{data.serviceName}</a>
+		</div>
+		<div class="">
+			<ul>
+				<li class="text-white">test</li>
+				<li class="text-white">test</li>
+				<li class="text-white">test</li>
+				<li class="text-white">test</li>
+			</ul>
+		</div>
+		<div class="">
+			<ul>
+				<li class="text-white">test</li>
+				<li class="text-white">test</li>
+				<li class="text-white">test</li>
+				<li class="text-white">test</li>
+			</ul>
+		</div>
+		<div class="">
+			<ul>
+				<li class="text-white">test</li>
+				<li class="text-white">test</li>
+				<li class="text-white">test</li>
+				<li class="text-white">test</li>
+			</ul>
+		</div>
+	</div>
+	<!---->
+	<!--s: footer最下部-->
+	<hr class="s-hr container mx-auto" />
+	<div class="container mx-auto flex">
+		<a href="/terms" class="text-white">利用規約</a>
+	</div>
 </footer>
 
 <style>
