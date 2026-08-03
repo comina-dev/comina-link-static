@@ -5,7 +5,7 @@
 </script>
 
 <section class="min-h-screen bg-gray-300">
-	<div class="flex">
-		<p class="mt-100 mx-auto text-4xl">test</p>
+	<div class="flex pt-25">
+		<img src="{data.poweredbylogo}" alt="Powered by {data.developedby}" class="mx-auto w-20 mt-25" />
 	</div>
 </section>
